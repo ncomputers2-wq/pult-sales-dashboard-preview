@@ -1,0 +1,466 @@
+<!DOCTYPE html><html lang="ru" data-astro-cid-gopsdxsp><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src data:; frame-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'"><meta name="referrer" content="no-referrer"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij4NCiAgPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiByeD0iMTQiIGZpbGw9IiNkOWZhNjgiLz4NCiAgPHBhdGggZD0iTTEyIDM0aDEwbDUtMTIgOCAyMiA1LTEwaDEyIiBmaWxsPSJub25lIiBzdHJva2U9IiMxODE3MjMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+DQo8L3N2Zz4NCg==" type="image/svg+xml"><title>Дашборд продаж сайта и маркетплейсов — Пульт продаж</title><meta name="description" content="Смотрите заказы, оплаты, выплаты, расходы и товары по подключённым каналам. Посмотрите интерактивный пример дашборда продаж без регистрации."><style>.product-switch {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px;
+  width: min(100%, 340px);
+  padding: 4px;
+  border: 1px solid #6b5436;
+  border-radius: 10px;
+  background: #211b15;
+}
+.product-switch a {
+  display: grid;
+  place-items: center;
+  min-height: 43px;
+  padding: 5px 12px;
+  border-radius: 6px;
+  color: #ffe4ba;
+  font-size: 15px;
+  font-weight: 800;
+}
+.product-switch a:hover { background: #36291c; }
+.product-switch a[aria-current="page"] { color: #241709; background: #f4bf72; }
+
+.with-products .nav {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 10px 20px;
+  align-items: center;
+  padding-block: 12px;
+}
+.with-products .product-switch { grid-column: 2; grid-row: 1; justify-self: center; }
+.with-products .nav > .pill { grid-column: 3; grid-row: 1; }
+.with-products .nav > nav { grid-column: 1 / -1; grid-row: 2; }
+
+@media (max-width: 760px) {
+  .with-products .nav { grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
+  .with-products .nav > .pill { grid-column: 2; }
+  .with-products .product-switch { grid-column: 1 / -1; grid-row: 2; width: 100%; }
+  .with-products .nav > nav { grid-row: 3; }
+}
+
+@media (max-width: 360px) {
+  .with-products .nav .brand { font-size: 17px; }
+  .with-products .nav > .pill { font-size: 11px; padding-inline: 8px; }
+  .with-products .nav > nav { font-size: 13px; }
+}
+</style><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.55 Arial,sans-serif;color:#182329;background:#f8f8f5}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #a3ccff;outline-offset:3px}.wrap{max-width:1200px;margin:auto;padding:0 32px}header{border-bottom:1px solid #cdd3d3}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:900;letter-spacing:-.05em;font-size:24px;white-space:nowrap}.brand b{color:#087a55}.nav nav{display:flex;gap:24px;font-size:14px;font-weight:bold}.pill,.btn{display:inline-block;border:0;padding:13px 20px;background:#087a55;color:white;font-weight:bold;border-radius:5px}.btn.alt{background:white;color:#1d302b;border:1px solid #b8c9c2}.hero{padding:68px 0 52px}.eyebrow{text-transform:uppercase;letter-spacing:.13em;color:#087a55;font-size:13px;font-weight:bold}.hero h1,h2,h3,p{margin-top:0}h1{font-size:clamp(42px,6vw,82px);line-height:.99;letter-spacing:-.065em;margin:20px 0 22px;max-width:1000px}h1 em{font-style:normal;color:#087a55}h2{font-size:clamp(32px,4vw,54px);line-height:1.04;letter-spacing:-.05em;margin-bottom:19px}h3{font-size:22px;line-height:1.15;letter-spacing:-.025em}.lead{font-size:21px;max-width:820px;color:#52615d}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 36px}.compare{background:white;border:1px solid #c9d3ca;border-radius:10px;overflow:hidden}.call{padding:18px 24px;background:#e3ebe7;display:flex;align-items:center;gap:15px;font-weight:bold}.call span{background:#fff;border-radius:50%;width:40px;height:40px;display:grid;place-items:center}.split{display:grid;grid-template-columns:1fr 1fr}.side{padding:28px}.side.manual{background:#f6f4f1;border-right:1px solid #d8d9d4}.side.auto{background:#ebf5ef}.tag{font-size:12px;text-transform:uppercase;letter-spacing:.1em;font-weight:bold;color:#7b433c}.auto .tag{color:#087a55}.steps{margin:15px 0 0;padding:0;list-style:none}.steps li{display:flex;gap:12px;border-top:1px solid #d0d9d0;padding:13px 0;align-items:flex-start}.steps li b{display:block}.steps li small{display:block;color:#67746d}.num{font-weight:bold;min-width:23px;color:#8c958d}.auto .num{color:#087a55}.loss{background:#eaded8;border-left:4px solid #ad5c48;padding:12px;margin-top:15px;font-size:14px}.note{background:#d9ebe0;border-left:4px solid #087a55;padding:12px;margin-top:15px;font-size:14px}.section{padding:76px 0;border-top:1px solid #d8ded8}.dark{background:#142b26;color:#eef5ec}.dark .eyebrow{color:#8fe3b7}.dark p{color:#c7d9d0}.section-intro{max-width:820px}.stagebar{display:flex;gap:5px;margin:30px 0 16px;flex-wrap:wrap}.stagebar button{border:1px solid #bacac1;border-radius:5px;color:#27403a;background:#fff;padding:12px 15px;text-align:left;flex:1;min-width:110px}.stagebar button.active{background:#087a55;color:white;border-color:#087a55}.stagegrid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.box{padding:26px;border:1px solid #c9d3ca;border-radius:8px;background:white}.box.bad{border-top:4px solid #ad5c48}.box.good{border-top:4px solid #087a55}.box p:last-child{margin-bottom:0}.micro{font-size:14px;color:#69746f}.demo{display:grid;grid-template-columns:1fr 1.05fr;gap:38px;align-items:start}.panel{background:white;color:#182329;border-radius:9px;overflow:hidden}.panelhead{background:#dcece2;padding:13px 20px;font-weight:bold;display:flex;justify-content:space-between;gap:12px}.panelbody{padding:24px}.transcript{border-left:3px solid #087a55;padding-left:14px;color:#41564f!important}.formrows{display:grid;gap:8px;margin:18px 0}.field{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:center}.field input{width:100%;border:1px solid #c3cdc5;border-radius:4px;padding:9px;background:#f8faf8}.outcomes{margin-top:18px;display:grid;gap:8px}.outcomes div{padding:10px 12px;background:#f0f3f0;border:1px solid #d8e0d8;border-radius:4px}.outcomes.done div{background:#e0f3e6;border-color:#acd0b8}.outcomes.done div:before{content:"✓ ";color:#087a55;font-weight:bold}.pilltag{display:inline-block;background:#e9efea;border-radius:3px;padding:5px 8px;font-size:12px;font-weight:bold;color:#28443a}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}.three>div{padding:24px 0;border-top:3px solid #087a55}.three .big{font-weight:900;font-size:42px;letter-spacing:-.07em;color:#087a55}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:36px}.tabular{width:100%;border-collapse:collapse;background:white;color:#182329;margin:24px 0;table-layout:fixed}.tabular th,.tabular td{text-align:left;padding:16px;border:1px solid #d8e0db;vertical-align:top}.tabular thead th{background:#e2eae5}.tabular thead th:last-child{background:#cce8d8}.tabular td:first-child{font-weight:bold}.quote{padding:22px;border-left:4px solid #087a55;background:#eaf1ea}.architecture{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;align-items:stretch;margin:26px 0}.arch{border:1px solid #a1c8b2;padding:20px;border-radius:6px;background:#224238}.arch b{display:block;color:#fff;font-size:19px}.arch small{color:#c7d9d0}.arch.mid{background:#087a55}.case{display:grid;grid-template-columns:1fr 1fr;gap:40px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:18px}.metric{border-top:3px solid #087a55;padding:16px 0}.metric strong{font-size:38px;line-height:1;letter-spacing:-.055em;color:#087a55;display:block;margin-bottom:8px}.price{font-size:52px;font-weight:900;letter-spacing:-.07em;line-height:1}.price small{font-size:16px;letter-spacing:0;font-weight:normal}.form{display:grid;gap:14px}.form input{width:100%;padding:13px;border:1px solid #bdc9c1;background:#fff;border-radius:4px}.form label{font-weight:bold}.foot{background:#e3e9e4;padding:30px 0}.footer{text-align:justify}.disclaimer{font-size:13px;color:#617169}
+@media(max-width:760px){.wrap{padding:0 18px}.nav{gap:8px;min-height:60px}.nav nav{display:none}.brand{font-size:21px}.pill{font-size:13px;padding:10px}.hero,.section{padding:42px 0}.split,.stagegrid,.demo,.twocol,.case,.three,.architecture{grid-template-columns:1fr}.side.manual{border-right:0;border-bottom:1px solid #d8d9d4}.side,.box,.panelbody{padding:19px}.tabular th,.tabular td{font-size:13px;padding:9px;overflow-wrap:anywhere}.field{grid-template-columns:90px 1fr}.stagebar button{flex:1 0 30%;font-size:13px}.hero h1{font-size:46px}.lead{font-size:18px}.metric strong{font-size:32px}}
+
+
+/* Концепция F: editorial B2B, контраст до и после */
+:root{--red:#c62324;--ink:#201f20;--muted:#777274;--line:#ded9d8;--green:#087a55}
+body{background:#fff;color:var(--ink);font-family:Arial,"Helvetica Neue",sans-serif;line-height:1.53}
+.wrap{max-width:1250px;padding:0 38px}.nav{min-height:68px}.brand{color:var(--red);font-size:25px;letter-spacing:-.05em}.brand b{color:var(--red)}header{border-color:#dcd8d7;background:#fff}.nav nav{font-size:14px;font-weight:500;gap:30px}.nav nav a:hover{color:var(--red)}
+.pill,.btn{background:var(--red);border-radius:3px;box-shadow:none;padding:13px 22px}.btn.alt{border-color:#c5bfbd;background:white;color:var(--ink)}.btn:hover,.pill:hover{filter:brightness(.91)}.eyebrow{color:var(--red);font-size:12px;font-weight:800;letter-spacing:.14em}
+.hero{padding:42px 0 42px;background:#fff}.hero h1{font-size:clamp(40px,5.2vw,72px);margin:13px 0 16px;letter-spacing:-.06em;line-height:1.01;max-width:1100px}.hero h1 em{color:var(--red)}.hero .lead{font-size:19px;max-width:880px;color:#454344;line-height:1.4;margin-bottom:26px}.compare{border:none;border-radius:0;overflow:visible;background:transparent}.call{display:flex;align-items:center;background:#fff;border-top:1px solid #c9c6c5;border-bottom:1px solid #dedbd9;padding:10px 0;font-size:15px;color:#3b3737;margin-bottom:12px}.call span{background:#f0eeed;width:30px;height:30px;color:var(--red);font-size:16px}.call small{margin-left:auto;color:#827b7b;font-weight:500;font-size:13px}.comparison-head,.comparison-row{display:grid;grid-template-columns:1fr 44px 1fr;gap:0;align-items:stretch}.comparison-head>div{font-weight:800;font-size:19px;letter-spacing:-.025em;padding:11px 17px;background:#e7e5e4;border-radius:5px 5px 0 0}.comparison-head>div:last-child{background:var(--red);color:white}.comparison-head .empty{background:none}.before,.after{display:flex;align-items:center;gap:14px;padding:11px 17px;min-height:49px;border-bottom:1px solid #fff;background:#f0eeee;font-size:15px;line-height:1.35}.after{background:#fff0ef;color:#392222}.comparison-row:last-child .before,.comparison-row:last-child .after{border-radius:0 0 5px 5px}.before i,.after i{font-style:normal;font-size:21px;line-height:1;color:#5e5a5a;width:26px;text-align:center;flex:none}.after i{color:var(--red);font-weight:bold}.connector{display:grid;place-items:center;color:var(--red);font-size:27px;font-weight:700}.comparison-foot{display:grid;grid-template-columns:1fr 1fr;gap:44px;font-size:13px;margin-top:8px;color:#6e6161}.comparison-foot div:last-child{color:#833a3b}.hero-bottom{display:flex;gap:24px;align-items:center;justify-content:space-between;margin-top:23px}.hero-bottom .actions{margin:0;flex-shrink:0}.hero-benefits{display:flex;gap:15px;font-size:13px;font-weight:bold}.hero-benefits span{padding-left:12px;border-left:2px solid var(--red)}
+.section{padding:76px 0;border-top:1px solid var(--line)}h2{font-size:clamp(32px,4.2vw,55px);letter-spacing:-.055em;line-height:1.05}h3{letter-spacing:-.035em}.lead{color:#575253}.section:nth-of-type(2n):not(.dark){background:#faf9f8}.dark{background:#222124;color:#fff}.dark .eyebrow{color:#ffaaa8}.dark p{color:#ddd4d3}.stagebar{gap:0;border-bottom:2px solid var(--red);margin:30px 0 18px}.stagebar button{border-radius:0;border:1px solid #ddd8d8;border-bottom:none;font-weight:bold;margin-right:-1px;min-height:48px;color:#403d3d}.stagebar button.active{background:var(--red);color:white;border-color:var(--red)}.stagegrid{gap:18px}.box{border-radius:4px;border:1px solid #d9d4d3;box-shadow:none}.box.bad{border-top:4px solid #8f8988}.box.good{border-top:4px solid var(--red)}.tag{color:#6f6666}.box.good .tag{color:var(--red)!important}.panel{border-radius:5px;border:1px solid #eee4e4}.panelhead{background:#f1e9e8;color:#2c2524;font-size:14px}.transcript{border-left:3px solid var(--red);color:#4c4444!important}.field input,.form input{border-color:#d9d1d0;border-radius:3px;background:#fff}.panel .btn#confirm{background:var(--green)}.outcomes div{background:#f3f1ef;border-color:#e6dfdd}.outcomes.done div{background:#e2f4e9;border-color:#a6ceba}.tabular{border:none}.tabular th,.tabular td{border-color:#e2dddc;padding:17px}.tabular thead th{background:#e9e6e5}.tabular thead th:last-child{background:var(--red);color:white}.tabular tbody tr td:last-child{background:#fff5f4}.quote{background:#f0edeb;border-left:4px solid #9b9291}.three>div,.metric{border-top:3px solid var(--red)}.metric strong,.three .big{color:var(--red)}.arch{background:#393638;border-color:#655959;border-radius:4px}.arch.mid{background:var(--red);border-color:var(--red)}.arch small{color:#eee0de}.price{color:var(--red)}.foot{background:#ece9e7}.micro,.disclaimer{color:#777170}.dark .micro{color:#d0c7c6}.form .btn{background:var(--red)}
+@media(max-width:1000px){.hero-bottom{display:block}.hero-benefits{margin-top:18px}.nav nav{gap:14px}}
+@media(max-width:760px){.wrap{padding:0 18px}.hero{padding:30px 0}.hero h1{font-size:clamp(38px,9vw,54px)}.hero .lead{font-size:17px;margin-bottom:20px}.comparison-head,.comparison-row{grid-template-columns:1fr 22px 1fr}.comparison-head>div{padding:9px 8px;font-size:15px;line-height:1.25}.before,.after{padding:10px 7px;min-height:65px;gap:5px;font-size:12px}.before i,.after i{font-size:16px;width:16px}.connector{font-size:18px}.call{font-size:13px;align-items:flex-start}.call small{display:none}.comparison-foot{gap:22px;font-size:12px}.hero-benefits{gap:10px;font-size:11px}.hero-benefits span{padding-left:7px}.hero-bottom .actions{gap:8px}.hero-bottom .btn{font-size:13px;padding:10px 12px}.section{padding:45px 0}.stagebar button{font-size:12px;padding:10px}.tabular th,.tabular td{font-size:13px;padding:8px}.panelbody,.box{padding:17px}.nav .pill{font-size:12px;padding:10px}.brand{font-size:20px}}
+
+/* F+: блоки экономики и сравнения нагрузки */
+.hero .lead{max-width:1020px}.comparison-row .before,.comparison-row .after{min-height:42px;padding-top:9px;padding-bottom:9px}.hero h1{font-size:clamp(40px,5.1vw,70px)}
+.day-flow{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:30px 0 15px}.day-flow article{border-top:3px solid var(--red);padding:21px 18px 12px;background:#fff;border-bottom:1px solid #ddd8d7}.phase{font-size:34px;color:var(--red);font-weight:900;letter-spacing:-.045em;margin-bottom:13px}.day-flow p{color:#575253;margin:0}
+.economy-section{background:#f8f4f3!important}.economy-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:24px;margin:35px 0}.calc-controls,.calc-result{padding:26px;background:#fff;border:1px solid #d8cfcd;border-radius:5px}.calc-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}.calc-head h3{margin:0}.calc-head span{font-size:12px;font-weight:bold;color:#8d7776}.calc-controls label{display:block;font-size:15px;font-weight:bold;margin-top:16px}.calc-controls label output{float:right;color:var(--red);font-size:18px;font-weight:900}.calc-controls input[type=range]{width:100%;margin:9px 0;accent-color:var(--red)}.calc-controls input[type=number]{width:100%;padding:11px 12px;border:1px solid #cfc8c6;border-radius:3px;margin-top:7px;background:#fff;color:#262224}.calc-controls .micro{margin:12px 0 0}.calc-result{border-top:4px solid var(--red);background:#fff}.calc-label{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:#756a69;font-weight:bold}.staff-number{display:flex;align-items:baseline;gap:13px;margin:10px 0 12px;color:#686363;font-size:53px;font-weight:900;line-height:1}.staff-number strong{color:var(--red);font-size:70px;letter-spacing:-.075em}.staff-arrow{font-size:38px;font-weight:400;color:var(--red)}.staff-number small{font-size:16px;letter-spacing:0;font-weight:normal}.staff-bars{display:grid;gap:7px;margin:18px 0}.staff-bars div{display:grid;grid-template-columns:160px 1fr;gap:8px;align-items:center;font-size:13px;color:#6e6666}.staff-bars i{height:15px;width:100%;background:#a4a09d;border-radius:2px;transition:width .2s}.staff-bars div:last-child i{background:#c62324}.calc-result #staff-explain{font-size:17px;font-weight:bold;color:var(--red);margin:16px 0}.calc-metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px}.calc-metrics>div{border-top:1px solid #d7cfcd;padding:10px 0}.calc-metrics small,.calc-metrics span{display:block;color:#6c6564;font-size:12px}.calc-metrics strong{font-size:clamp(22px,2.7vw,32px);letter-spacing:-.055em;color:#211e1e;line-height:1.3;display:block;margin:5px 0}.calc-result #calc-note{margin:16px 0 0}.economy-bottom{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.economy-bottom>div{padding:18px 0;border-top:2px solid var(--red)}.economy-bottom b{font-size:20px;font-weight:800}.economy-bottom p{margin:8px 0 0;color:#575253}
+@media(max-width:760px){.day-flow,.economy-grid,.economy-bottom{grid-template-columns:1fr}.calc-controls,.calc-result{padding:17px}.calc-metrics strong{font-size:24px}.staff-number{font-size:45px}.staff-number strong{font-size:58px}.staff-bars div{grid-template-columns:120px 1fr}.comparison-row .before,.comparison-row .after{min-height:56px}.calc-head span{text-align:right}}
+/* C: графит, металл и золотая линия автоматизации */
+:root{--gold:#e9b764;--gold-bright:#ffdea0;--ink:#f4eee4;--muted:#b7aea2;--line:#39342c;--red:#e9b764;--green:#18714d}
+body{background:#101112;color:var(--ink);font-family:Arial,"Helvetica Neue",sans-serif;line-height:1.55}
+header{background:#101112;border-bottom:1px solid #352e26}.nav{min-height:76px}.nav nav a{color:#d8d0c4}.brand{color:#fff;font-weight:800;display:inline-flex;align-items:center;gap:11px;font-size:25px;letter-spacing:-.045em}.brand-mark{display:flex;gap:3px;transform:skew(-28deg)}.brand-mark i{width:12px;height:22px;background:linear-gradient(160deg,#fce0a8,#bf8744);border:1px solid #f2ca8b}.nav nav a:hover{color:var(--gold)}.pill{border:1px solid #ceaa6d;border-radius:7px;color:#ffe6b6;background:transparent}.pill:hover{background:#302619}
+.hero{background:radial-gradient(ellipse at 70% 71%,#342919 0,transparent 42%),linear-gradient(150deg,#0d0e0f,#191719 65%,#0c0c0d);padding:56px 0 48px;position:relative;overflow:hidden}.hero:before,.hero:after{content:"";position:absolute;left:-20%;bottom:-100px;width:140%;height:210px;transform:rotate(-11deg);background:linear-gradient(180deg,transparent,#bc935311 40%,#f1ddaf16);pointer-events:none}.hero:after{bottom:0;transform:rotate(12deg);opacity:.55}.hero .wrap{position:relative;z-index:1}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:.13em}.hero h1{font-size:clamp(42px,5.5vw,76px);line-height:1.04;letter-spacing:-.055em;color:#fff;margin:12px 0 18px}.hero h1 em{color:var(--gold)}.hero .lead{color:#e0d8ca;max-width:800px;font-size:19px;margin-bottom:25px}.flow{margin:22px 0 19px;position:relative}.flow-grid{position:relative;min-height:292px;display:grid;grid-template-columns:23% 24% 26%;gap:10%;align-items:center;isolation:isolate}.flow-wires{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.flow-node{background:linear-gradient(145deg,#312b22,#19191b 76%);border:1px solid #8c6c40;border-radius:12px;box-shadow:inset 0 1px 0 #f7d69347,0 8px 25px #0006;display:flex;align-items:center;gap:13px;padding:17px 14px;color:#fff;min-height:80px;position:relative}.flow-node:before{content:"";position:absolute;top:-1px;left:10%;width:80%;height:1px;background:linear-gradient(90deg,transparent,#ffe5b2,transparent);box-shadow:0 0 15px 2px #ffc56b55}.flow-node b{font-size:16px;line-height:1.3;font-weight:700}.flow-node small{display:block;color:#cebaa0;font-size:12px;margin-top:4px}.flow-node svg{width:31px;height:31px;flex:none;fill:none;stroke:#edbd70;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.start-node svg{fill:#e7b56a;stroke:#e7b56a}.confirm-node{background:linear-gradient(140deg,#3d2d19,#201d18);border-color:#d7ac67;box-shadow:0 0 25px #ffc46b23,inset 0 0 23px #f6bf6121}.round-check{display:grid;place-items:center;width:43px;height:43px;flex:none;background:linear-gradient(145deg,#ffe7ab,#d29c50);border-radius:50%;color:#382815;font-weight:900;font-size:26px;box-shadow:0 0 19px #f7c56b70}.flow-out{display:grid;gap:11px}.flow-out .flow-node{min-height:63px;padding:11px 14px;background:linear-gradient(145deg,#332b22,#161618);border-color:#725a3c}.flow-out .flow-node b{font-size:15px}.wave{display:flex;gap:2px;align-items:center;margin-left:auto}.wave i{width:2px;background:#fbd18d;height:14px;box-shadow:0 0 6px #e9b764}.wave i:nth-child(2n){height:25px}.wave i:nth-child(3n){height:8px}.hero-bottom{margin-top:20px;display:flex;justify-content:flex-start}.hero-benefits span{color:#d7c4a6;border-color:#bd9252}.btn{border-radius:7px;background:linear-gradient(150deg,#ffe0a3,#bf8847);color:#20160c;border:1px solid #e9b764;font-weight:800;box-shadow:0 5px 17px #0003}.btn.alt{background:transparent;border:1px solid #8b704c;color:#f0d7ac}.btn:hover{filter:brightness(1.08)}.section{background:#141414!important;border-top:1px solid #342c21;padding:70px 0}.section:nth-of-type(2n):not(.dark){background:#1c1a18!important}.section.dark{background:radial-gradient(ellipse at 65% 40%,#33271a,#131313 64%)!important;color:#fff}.lead,.section p{color:#c9c0b3}.section h2,.section h3{color:#f6eee3}.section .eyebrow{color:var(--gold)}.comparison-head>div{background:#353332;color:#ddd1c4}.comparison-head>div:last-child{background:linear-gradient(150deg,#e7bd77,#ad783a);color:#20160d}.comparison-head .empty{background:none}.before,.after{border-bottom:1px solid #3b342b;background:#242322;color:#d6cec4}.after{background:#32291e;color:#f2e4c9}.before i{color:#ada397}.after i,.connector{color:#e9b764}.comparison-foot,.comparison-foot div:last-child{color:#bfb19f}.call{background:transparent;border-color:#3b3329;color:#d9ccba}.call span{background:#322b20;color:#e8bb72}.call small{color:#a89580}.box,.panel{background:#22201d;color:#f6eee3;border-color:#4b3f2e}.box p,.panel p{color:#d0c3b0}.box.bad{border-top-color:#817569}.box.good{border-top-color:#d8a65e}.tag{color:#b8a996}.box.good .tag{color:#e9b764!important}.stagebar{border-color:#d8a65e}.stagebar button{background:#242124;color:#d1c2ae;border-color:#4b4031}.stagebar button.active{background:#dcb370;color:#1b1410;border-color:#dcb370}.panelhead{background:#30291f;color:#f5dfb8}.transcript{border-left-color:#e5b469;color:#ddd0bf!important}.field input,.form input{background:#151515;border-color:#60503c;color:#fff}.panel .btn#confirm{background:#16724e;color:white;border-color:#2a916a}.outcomes div{background:#1a1918;border-color:#40382d}.outcomes.done div{background:#193b2b;color:#e1f5e9;border-color:#407e5c}.tabular{background:#1b1a19;color:#dfd6c7}.tabular th,.tabular td{border-color:#39312a}.tabular thead th{background:#36312b;color:#e5d2b3}.tabular thead th:last-child{background:#c69a55;color:#20170e}.tabular tbody tr td:last-child{background:#2b251c}.quote{background:#2a2826;border-left-color:#736958;color:#d8c5ac}.three>div,.metric{border-top-color:#d6a65e}.metric strong,.three .big{color:#e9b764}.arch{background:#25211c;border-color:#6d5335}.arch.mid{background:linear-gradient(140deg,#dcb371,#9d6c32);border-color:#dfb979}.arch.mid b,.arch.mid small{color:#21160d}.arch small{color:#d7c5ac}.price{color:#edc47d}.form .btn{background:linear-gradient(145deg,#ffe0a3,#bf8847)}.foot{background:#100e0c}.micro,.disclaimer,.section .micro{color:#ad9f8d;font-size:13px}
+@media(max-width:900px){.flow-grid{grid-template-columns:24% 25% 28%;gap:8%;}.flow-node{padding:13px 10px;gap:8px}.flow-node b{font-size:14px}.wave{display:none}.hero-bottom{display:flex}.flow-out .flow-node b{font-size:13px}}
+@media(max-width:760px){.hero{padding:35px 0}.hero h1{font-size:clamp(38px,9vw,54px)}.flow-grid{display:flex;flex-direction:column;gap:17px;min-height:0;align-items:stretch}.flow-wires{display:none}.flow-node{min-height:75px}.start-node,.confirm-node{margin:auto;width:min(100%,340px);justify-content:center}.start-node:after,.confirm-node:after{content:"";position:absolute;bottom:-18px;left:50%;height:17px;width:2px;background:#edb967;box-shadow:0 0 10px #e9b764}.flow-out{grid-template-columns:1fr 1fr;gap:9px}.flow-out .flow-node{padding:11px 8px;gap:8px;min-height:70px}.flow-out .flow-node svg{width:24px;height:24px}.flow-out .flow-node b{font-size:12px}.hero-bottom{display:block}.hero-benefits{margin-top:15px}.nav{min-height:62px}.nav .brand{font-size:20px}.brand-mark i{height:18px;width:9px}.nav .pill{padding:9px 11px}.section{padding:45px 0}.hero .lead{font-size:17px}}
+
+/* C+ new sections */
+.hero .lead{max-width:900px}.economy-section{background:radial-gradient(ellipse at 70% 40%,#36291c,#181716 65%)!important}
+.day-flow article{background:#23201c;border-top-color:#e9b764;border-bottom-color:#3e3529}.day-flow p{color:#d1c2af}.phase{color:#e9b764}
+.calc-controls,.calc-result{background:#24211d;border-color:#50402e;color:#f5ede0}.calc-result{border-top-color:#e9b764}.calc-head span,.calc-label{color:#baa791}.calc-controls label output{color:#f1c27b}.calc-controls input[type=range]{accent-color:#e9b764}.calc-controls input[type=number]{background:#171615;border-color:#63513c;color:#f9f2e6}.staff-number{color:#b6aba0}.staff-number strong,.staff-arrow,.calc-result #staff-explain{color:#e9b764}.staff-bars div{color:#c9bba7}.staff-bars i{background:#70675b}.staff-bars div:last-child i{background:linear-gradient(90deg,#b78a4d,#e9b764)}.calc-metrics>div{border-color:#4c3d2d}.calc-metrics small,.calc-metrics span{color:#c9bba7}.calc-metrics strong{color:#f6ead8}.economy-bottom>div{border-top-color:#e9b764}.economy-bottom p{color:#c9c0b3}
+
+.agent-flow {
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #d5a35b;
+  border-radius: 21px;
+  background: linear-gradient(155deg, #332719, #201b17);
+  box-shadow: inset 0 1px #ffdb9350, 0 0 30px #edae452b;
+}
+.agent-flow h2 {
+  margin: 0 0 12px;
+  color: #ffdea0;
+  font-size: clamp(18px, 2vw, 25px);
+  line-height: 1.15;
+  letter-spacing: -.025em;
+}
+.agent-flow .flow-out .flow-node { box-shadow: none; }
+.agent-flow .flow-out .flow-node b { overflow-wrap: anywhere; }
+.coaching-intro { max-width: 770px; }
+.coaching-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+.coaching-card {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid #574632;
+  border-radius: 12px;
+  background: #23201c;
+}
+.coaching-card h3 { margin-bottom: 12px; }
+.coaching-card p { color: #ddd0bc; }
+.coaching-card dl { margin: 0; }
+.coaching-card dl div { border-top: 1px solid #4d3e2e; padding: 14px 0; }
+.coaching-card dl div:last-child { padding-bottom: 0; }
+.coaching-card dt { color: #f3ca87; font-weight: 700; }
+.coaching-card dd { margin: 4px 0 0; color: #e6ddd0; }
+.coaching-demo-note { margin: 16px 0 0; }
+.calc-controls .calc-help { display: block; margin-top: 4px; color: #c9bba7; font-size: 13px; }
+.calc-controls .calc-feedback { display: block; margin-top: 4px; color: #ffd594; font-size: 13px; }
+.calc-controls .calc-feedback:empty { margin-top: 0; }
+.calc-controls input[aria-invalid="true"] { border-color: #e9b764; }
+.calc-scenario {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 22px 0 0;
+}
+.calc-scenario-card {
+  min-width: 0;
+  padding: clamp(14px, 2vw, 22px);
+  border: 1px solid #735b3d;
+  border-radius: 9px;
+  background: linear-gradient(145deg, #33271b, #24201c);
+}
+.calc-scenario-card:first-child { background: #24211d; }
+.calc-scenario-card h3 {
+  margin: 0 0 9px;
+  color: #f5ead8;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+.calc-scenario-value {
+  display: block;
+  margin-bottom: 8px;
+  color: #ffda92;
+  font-size: clamp(22px, 3vw, 38px);
+  letter-spacing: -.045em;
+  font-weight: 800;
+  line-height: 1.13;
+  overflow-wrap: anywhere;
+}
+.calc-scenario-value[data-missing] {
+  font-size: clamp(16px, 2vw, 21px);
+  letter-spacing: 0;
+}
+.calc-scenario .staff-number {
+  gap: clamp(6px, 1vw, 12px);
+  flex-wrap: wrap;
+  margin: 0 0 8px;
+  font-size: clamp(30px, 4vw, 49px);
+}
+.calc-scenario .staff-number strong { font-size: 1em; }
+.calc-scenario .staff-arrow { font-size: .68em; }
+.calc-scenario .staff-number small { color: #e6d9c7; }
+.calc-scenario-detail {
+  margin: 0;
+  color: #d4c7b6;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.calc-scenario-detail strong { color: #ffe4ae; }
+.calc-scenario + .economy-grid { margin-top: 18px; }
+.calc-result h3 { margin-bottom: 12px; }
+@media (min-width: 761px) and (max-width: 1050px) {
+  .nav { gap: 16px; }
+  .nav nav { gap: 14px; flex-wrap: wrap; justify-content: center; }
+}
+@media (max-width: 760px) {
+  .coaching-grid { grid-template-columns: 1fr; gap: 14px; }
+  .agent-flow { padding: 12px; }
+  .agent-flow .flow-out { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .calc-scenario { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .calc-scenario-card:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 365px) {
+  .calc-scenario { grid-template-columns: minmax(0, 1fr); }
+}
+
+.lab-intro { margin-bottom: 24px; }
+.lab-intro .lead { max-width: 720px; margin-bottom: 0; }
+.crm-lab {
+  --lab-green: #047857;
+  --lab-dark: #022c22;
+  --lab-line: #dce5eb;
+  --lab-text: #0f172a;
+  --lab-muted: #475569;
+  color: var(--lab-text);
+  background: #f8fafc;
+  border: 1px solid #76968b;
+  border-radius: 12px;
+  overflow: hidden;
+  font-family: system-ui, sans-serif;
+}
+.crm-lab [hidden] { display: none !important; }
+.crm-lab button:focus-visible, .crm-lab select:focus-visible, .crm-lab textarea:focus-visible, .crm-lab summary:focus-visible {
+  outline: 3px solid #0e7490;
+  outline-offset: 3px;
+}
+.crm-lab h3, .crm-lab h4 { color: var(--lab-text); letter-spacing: -.025em; }
+.crm-lab p, .crm-lab li, .crm-lab label, .crm-lab dd, .crm-lab dt { overflow-wrap: anywhere; }
+.crm-lab p { color: var(--lab-muted); }
+.lab-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 16px;
+  min-height: 60px;
+  border-bottom: 1px solid var(--lab-line);
+  background: #fff;
+}
+.lab-brand { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; line-height: 1.2; }
+.lab-brand-mark { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 7px; color: #fff; background: var(--lab-green); font-weight: 800; }
+.lab-preview { padding: 4px 7px; border-radius: 4px; background: #edf2f7; color: #475569; font-size: 13px; white-space: nowrap; }
+.lab-layout { display: grid; grid-template-columns: 158px minmax(0, 1fr); min-height: 395px; }
+.lab-nav { display: flex; flex-direction: column; gap: 5px; padding: 14px 9px; background: var(--lab-dark); }
+.lab-nav button {
+  min-width: 0;
+  min-height: 40px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  padding: 8px 10px;
+  color: #ecfdf5;
+  font-size: 14px;
+  font-weight: 650;
+  text-align: left;
+}
+.lab-nav button:hover, .lab-nav button[aria-current="true"] { border-color: #377865; background: #115943; }
+.lab-nav button:focus-visible { outline-color: #86efac; outline-offset: 1px; }
+.lab-screen { min-width: 0; padding: clamp(14px, 2.4vw, 29px); }
+.lab-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 12px;
+  padding: 0 0 11px;
+  margin: 0 0 17px;
+  list-style: none;
+  border-bottom: 1px solid var(--lab-line);
+}
+.lab-steps li { padding: 4px 7px; color: #526170; font-weight: 650; font-size: 13px; }
+.lab-steps [aria-current="step"] { border-radius: 5px; background: #dff3ea; color: #065f46; }
+.lab-steps .lab-past { color: #067257; }
+.lab-title { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.lab-title h3 { margin: 0 0 4px; font-size: clamp(23px, 3vw, 32px); line-height: 1.14; scroll-margin-block: 12px; }
+.lab-kicker { color: #065f46; font-size: 14px; font-weight: 750; margin: 0 0 7px; }
+.lab-lead { margin: 0 0 12px; }
+.lab-status { display: inline-block; padding: 4px 8px; border-radius: 5px; background: #e2f5ee; color: #065f46; font-size: 13px; font-weight: 750; }
+.lab-status--wait { background: #fef3c7; color: #854d0e; }
+.lab-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+  gap: 14px;
+  align-items: start;
+  margin-top: 16px;
+}
+.lab-box {
+  padding: clamp(13px, 2vw, 19px);
+  min-width: 0;
+  border: 1px solid var(--lab-line);
+  background: #fff;
+  border-radius: 8px;
+}
+.lab-box h4 { margin: 0 0 7px; font-size: 18px; line-height: 1.25; }
+.lab-box p:last-child { margin-bottom: 0; }
+.lab-box--customer { background: #f0f9f5; border-color: #b6dfcf; }
+.lab-box--attention { border-left: 4px solid #047857; }
+.lab-call-visual { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; }
+.lab-call-icon { display: grid; place-items: center; width: 44px; height: 44px; flex-shrink: 0; border-radius: 50%; background: #d7f0e5; color: #086449; font-size: 25px; }
+.lab-call-visual h4, .lab-call-visual p { margin: 0; }
+.lab-call-visual p { font-size: 14px; }
+.lab-buttons { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 14px; }
+.lab-primary, .lab-secondary {
+  text-align: center;
+  min-height: 42px;
+  max-width: 100%;
+  padding: 8px 13px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-size: 15px;
+  line-height: 1.3;
+  font-weight: 730;
+}
+.lab-primary { background: var(--lab-green); color: #fff; }
+.lab-primary:hover { background: #065f46; }
+.lab-secondary { background: #fff; color: var(--lab-text); border-color: #bac9d0; }
+.lab-secondary:hover { background: #eaf5f0; border-color: #73a994; }
+.lab-reset { flex: 0 0 auto; min-height: 36px; font-size: 13px; }
+.lab-data { display: grid; gap: 8px; margin: 0; }
+.lab-data > div { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); gap: 7px; padding: 6px 0; }
+.lab-data > div + div { border-top: 1px solid #e8edf2; }
+.lab-data dt { color: var(--lab-muted); font-size: 14px; }
+.lab-data dd { margin: 0; color: var(--lab-text); font-weight: 630; font-size: 14px; }
+.lab-dialog { display: grid; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.lab-dialog li { padding: 8px 10px; border: 1px solid #e2e8f0; border-radius: 6px; background: #f7fafc; line-height: 1.4; font-size: 14px; }
+.lab-dialog li:nth-child(even) { background: #ebf8f2; border-color: #d1eadf; }
+.lab-dialog strong { color: #075841; }
+.lab-recording { margin-top: 13px; }
+.lab-recording p { margin: 0 0 5px; font-size: 14px; }
+.lab-recording audio { display: block; width: 100%; max-width: 100%; height: 42px; }
+.lab-box--customer > .lab-recording { margin-top: 0; }
+.lab-review label { display: block; margin: 12px 0 5px; color: #172e41; font-size: 14px; font-weight: 700; }
+.lab-review textarea, .lab-review select {
+  display: block;
+  width: 100%;
+  border: 1px solid #adbfc9;
+  border-radius: 6px;
+  padding: 9px;
+  background: #fff;
+  color: var(--lab-text);
+  font: inherit;
+}
+.lab-review textarea { resize: vertical; }
+.lab-table-wrap { max-width: 100%; overflow-x: auto; margin: 15px 0 12px; border: 1px solid var(--lab-line); border-radius: 6px; }
+.lab-table { width: 100%; border-collapse: collapse; min-width: 560px; background: #fff; text-align: left; }
+.lab-table th, .lab-table td { padding: 8px 9px; border-bottom: 1px solid #edf2f6; vertical-align: top; font-size: 13px; }
+.lab-table th { background: #ecf1f5; color: #374c60; white-space: nowrap; }
+.lab-table tr:last-child td { border-bottom: 0; }
+.lab-compact { margin: 12px 0; }
+.lab-foot { padding: 9px 16px; margin: 0; background: #fff; border-top: 1px solid var(--lab-line); color: #526170 !important; font-size: 13px; }
+.lab-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 800px) {
+  .lab-layout { grid-template-columns: 1fr; min-height: 0; }
+  .lab-nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding: 7px 5px; }
+  .lab-nav button { text-align: center; padding-inline: 3px; font-size: 13px; overflow-wrap: anywhere; }
+}
+@media (max-width: 615px) {
+  .lab-workspace { grid-template-columns: 1fr; gap: 9px; }
+  .lab-steps { gap: 2px 6px; }
+  .lab-header { padding-inline: 9px; gap: 5px; }
+  .lab-brand { gap: 5px; }
+  .lab-brand-mark { width: 25px; height: 25px; }
+  .lab-brand strong { font-size: 14px; }
+  .lab-reset { padding-inline: 6px; font-size: 12px; }
+  .lab-steps li { padding-inline: 4px; }
+}
+
+.nav > nav {
+  min-width: 0;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 8px;
+  font-size: 17px;
+  font-weight: 700;
+}
+.nav > nav > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 6px 7px;
+  border: 1px solid #65513a;
+  border-radius: 6px;
+  background: #211c16;
+  color: #fff0d6;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.nav > nav > a:hover,
+.nav > nav > a:focus-visible {
+  border-color: #ceaa6d;
+  background: #34291e;
+  color: #fff0d6;
+}
+.nav > nav > a[aria-current="location"],
+.nav > .pill[aria-current="location"] {
+  border-color: #e9b764;
+  background: #e9b764;
+  color: #251a0e;
+}
+@media (max-width: 760px) {
+  .nav {
+    flex-wrap: wrap;
+    row-gap: 10px;
+    padding-block: 10px 12px;
+  }
+  .nav > nav {
+    flex-basis: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    font-size: 15px;
+  }
+  .nav > nav > a {
+    min-height: 44px;
+    padding-inline: 5px;
+    text-align: center;
+    white-space: normal;
+  }
+}
+.hero-demo-link { max-width: 100%; margin-bottom: 20px; }
+@media (max-width: 760px) {
+  .hero-demo-link { font-size: 13px; padding: 10px 12px; }
+}
+#lead{scroll-margin-top:85px}
+#lead .lead-phone{display:block;position:relative;font-weight:normal}
+#lead .lead-prefix{position:absolute;left:13px;top:50%;transform:translateY(-50%);pointer-events:none}
+#lead #lead-phone{padding-left:39px}
+#lead #lead-phone-hint{margin-top:-10px}
+#lead .lead-consent-label{display:flex;gap:.65rem;align-items:flex-start;font-weight:normal}
+#lead #lead-consent{width:1.15rem;height:1.15rem;flex:none;margin:.18rem 0 0;padding:0;accent-color:#b07833}
+#lead .lead-legal-links{margin:.45rem 0 0;padding-left:1.8rem;display:flex;flex-wrap:wrap;gap:.3rem 1rem}
+#lead .lead-legal-links a{text-decoration:underline;text-underline-offset:.18em}
+#lead [aria-invalid="true"]{border-color:#b73724}
+#lead button:disabled{opacity:.65;cursor:default}
+#lead #feedback:empty{display:none}
+.case-action-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+@media (max-width: 760px) {
+  .case-action-links {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .case-action-links .btn,
+  .btn.alt.editorial-cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 54px;
+    padding: 11px 16px;
+    text-align: center;
+  }
+  .btn.alt.editorial-cta {
+    background: #f4bf72;
+    border-color: #f4bf72;
+    color: #20170d;
+    border-radius: 8px;
+  }
+}
+</style><style>.intro[data-astro-cid-gopsdxsp]{grid-template-columns:minmax(0,1.65fr) minmax(335px,1fr);align-items:center;gap:clamp(24px,4vw,64px);display:grid}.hero[data-astro-cid-gopsdxsp] .intro[data-astro-cid-gopsdxsp] h1[data-astro-cid-gopsdxsp]{text-wrap:balance;font-size:clamp(42px,5vw,72px)}.hero[data-astro-cid-gopsdxsp] .intro[data-astro-cid-gopsdxsp] .actions[data-astro-cid-gopsdxsp]{margin:24px 0 0}.hero[data-astro-cid-gopsdxsp] .signup[data-astro-cid-gopsdxsp]{background:linear-gradient(145deg,#31291f,#191919 85%);border-color:#896b42;border-radius:12px;box-shadow:inset 0 1px #ffdb933d,0 8px 26px #0004}.hero[data-astro-cid-gopsdxsp] .signup[data-astro-cid-gopsdxsp] h2[data-astro-cid-gopsdxsp]{margin-bottom:10px;font-size:32px}.signup[data-astro-cid-gopsdxsp] .form[data-astro-cid-gopsdxsp]{gap:12px}.signup[data-astro-cid-gopsdxsp] label[data-astro-cid-gopsdxsp]{font-size:14px}.signup[data-astro-cid-gopsdxsp] input[data-astro-cid-gopsdxsp]{margin-top:5px;padding:10px 12px;font-size:16px}.signup[data-astro-cid-gopsdxsp] input[data-astro-cid-gopsdxsp]::placeholder{color:#b7afa2}.signup[data-astro-cid-gopsdxsp] .btn[data-astro-cid-gopsdxsp]{padding-inline:8px}.signup[data-astro-cid-gopsdxsp] .micro[data-astro-cid-gopsdxsp]{margin:14px 0;line-height:1.4}.signup[data-astro-cid-gopsdxsp] .signup-links[data-astro-cid-gopsdxsp]{gap:6px;margin:0;font-size:14px;display:grid}.signup[data-astro-cid-gopsdxsp] a[data-astro-cid-gopsdxsp]{color:var(--gold-bright);text-underline-offset:3px;text-decoration:underline}.hero[data-astro-cid-gopsdxsp] .flow[data-astro-cid-gopsdxsp]{margin:36px 0 0}.hero[data-astro-cid-gopsdxsp] .start-node[data-astro-cid-gopsdxsp] svg[data-astro-cid-gopsdxsp]{fill:none}.hero[data-astro-cid-gopsdxsp] .flow-grid[data-astro-cid-gopsdxsp]{grid-template-columns:23% 24% 33%}.hero[data-astro-cid-gopsdxsp] .flow-grid[data-astro-cid-gopsdxsp] .flow-wires{background:linear-gradient(90deg,#0000 20%,#edbd70 35% 65%,#0000 75%) 50%/100% 2px no-repeat}.section[data-astro-cid-gopsdxsp] .lab-intro[data-astro-cid-gopsdxsp] .lead[data-astro-cid-gopsdxsp]{max-width:860px}#dashboard-demo-frame[data-astro-cid-gopsdxsp]{background:#f5f7f2;border:0;border-radius:10px;width:100%;height:clamp(540px,76vh,830px);display:block}#signup[data-astro-cid-gopsdxsp]{scroll-margin-top:24px}#expenses[data-astro-cid-gopsdxsp] .day-flow[data-astro-cid-gopsdxsp] .phase[data-astro-cid-gopsdxsp]{font-size:clamp(18px,1.6vw,23px);line-height:1.25}#expenses[data-astro-cid-gopsdxsp] .day-flow[data-astro-cid-gopsdxsp] h3[data-astro-cid-gopsdxsp]{margin:10px 0 14px;font-size:34px}#request[data-astro-cid-gopsdxsp] .box[data-astro-cid-gopsdxsp]>.micro[data-astro-cid-gopsdxsp]{margin-top:14px}.section[data-astro-cid-gopsdxsp] .day-flow[data-astro-cid-gopsdxsp] article[data-astro-cid-gopsdxsp]{overflow-wrap:anywhere;min-width:0}#expenses[data-astro-cid-gopsdxsp] .quote[data-astro-cid-gopsdxsp]{margin:24px 0 0}.section[data-astro-cid-gopsdxsp] h2[data-astro-cid-gopsdxsp]{text-wrap:balance}.section[data-astro-cid-gopsdxsp] .day-flow[data-astro-cid-gopsdxsp] article[data-astro-cid-gopsdxsp]{padding-bottom:22px}@media (width<=940px){.hero[data-astro-cid-gopsdxsp] .intro[data-astro-cid-gopsdxsp] h1[data-astro-cid-gopsdxsp]{font-size:42px}.hero[data-astro-cid-gopsdxsp] .flow-grid[data-astro-cid-gopsdxsp]{grid-template-columns:26% 26% 34%;gap:7%}.hero[data-astro-cid-gopsdxsp] .flow-node[data-astro-cid-gopsdxsp]{overflow-wrap:anywhere;min-width:0}.section[data-astro-cid-gopsdxsp] .day-flow[data-astro-cid-gopsdxsp]{gap:14px}.section[data-astro-cid-gopsdxsp] .day-flow[data-astro-cid-gopsdxsp] h3[data-astro-cid-gopsdxsp]{font-size:20px}#expenses[data-astro-cid-gopsdxsp] .day-flow[data-astro-cid-gopsdxsp] h3[data-astro-cid-gopsdxsp]{font-size:28px}}@media (width<=760px){.intro[data-astro-cid-gopsdxsp]{grid-template-columns:minmax(0,1fr);gap:28px}.hero[data-astro-cid-gopsdxsp] .intro[data-astro-cid-gopsdxsp] h1[data-astro-cid-gopsdxsp]{font-size:clamp(34px,9.6vw,54px)}.hero[data-astro-cid-gopsdxsp] .flow-grid[data-astro-cid-gopsdxsp]{gap:17px}.hero[data-astro-cid-gopsdxsp] .intro[data-astro-cid-gopsdxsp] .actions[data-astro-cid-gopsdxsp]{margin-top:18px}.intro[data-astro-cid-gopsdxsp] .actions[data-astro-cid-gopsdxsp] .btn[data-astro-cid-gopsdxsp]{text-align:center;flex:auto;padding:12px}.hero[data-astro-cid-gopsdxsp] .signup[data-astro-cid-gopsdxsp] h2[data-astro-cid-gopsdxsp]{font-size:28px}.section[data-astro-cid-gopsdxsp] .before[data-astro-cid-gopsdxsp],.section[data-astro-cid-gopsdxsp] .after[data-astro-cid-gopsdxsp]{overflow-wrap:anywhere;font-size:14px}.section[data-astro-cid-gopsdxsp] .stagebar[data-astro-cid-gopsdxsp] button[data-astro-cid-gopsdxsp]{flex-basis:42%}.section[data-astro-cid-gopsdxsp] .lead[data-astro-cid-gopsdxsp]{font-size:17px}#dashboard-demo-frame[data-astro-cid-gopsdxsp]{height:74svh;min-height:420px}#request[data-astro-cid-gopsdxsp] .twocol[data-astro-cid-gopsdxsp]{grid-template-columns:minmax(0,1fr);gap:14px}}@media (width<=360px){.hero[data-astro-cid-gopsdxsp] .intro[data-astro-cid-gopsdxsp] h1[data-astro-cid-gopsdxsp]{font-size:32px}.hero[data-astro-cid-gopsdxsp] .agent-flow[data-astro-cid-gopsdxsp] .flow-node[data-astro-cid-gopsdxsp]{text-align:center;flex-direction:column}.section[data-astro-cid-gopsdxsp] h2[data-astro-cid-gopsdxsp]{font-size:29px}}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body data-astro-cid-gopsdxsp>
+<header id="top" class="with-products" data-astro-cid-gopsdxsp><div class="wrap nav" data-astro-cid-gopsdxsp><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span>Пульт продаж</a><div class="product-switch" role="navigation" aria-label="Продукты «Пульта продаж»" data-astro-cid-gopsdxsp><a href="crm.html" data-astro-cid-gopsdxsp>CRM</a><a href="index.html" aria-current="page" data-astro-cid-gopsdxsp>Дашборд</a></div><a class="pill" href="#request" data-astro-cid-gopsdxsp>Оставить заявку</a><nav aria-label="Основная навигация" data-astro-cid-gopsdxsp><a href="#process" data-astro-cid-gopsdxsp>Как работает</a><a href="#reports" data-astro-cid-gopsdxsp>Отчёты</a><a href="#demo" data-astro-cid-gopsdxsp>Пример</a><a href="#expenses" data-astro-cid-gopsdxsp>Расходы</a><a href="#connection" data-astro-cid-gopsdxsp>Подключение</a><a href="#signup" data-astro-cid-gopsdxsp>Регистрация</a></nav></div></header><main data-astro-cid-gopsdxsp><section class="hero" data-astro-cid-gopsdxsp><div class="wrap" data-astro-cid-gopsdxsp><div class="intro" data-astro-cid-gopsdxsp><div data-astro-cid-gopsdxsp><div class="eyebrow" data-astro-cid-gopsdxsp>Дашборд для владельца магазина</div><h1 data-astro-cid-gopsdxsp>Продажи сайта и маркетплейсов <em data-astro-cid-gopsdxsp>в одном отчёте</em></h1><p class="lead" data-astro-cid-gopsdxsp>Сколько заказали вчера? Сколько денег пришло? Что удержали площадки? «Пульт продаж» автоматически собирает данные из подключённых магазинов. Вы видите продажи, возвраты и расходы по каждому каналу.</p><div class="actions" data-astro-cid-gopsdxsp><a class="btn" href="#demo" data-astro-cid-gopsdxsp>Посмотреть пример</a><a class="btn alt" href="#connection" data-astro-cid-gopsdxsp>Как подключить</a></div></div><div class="box signup" id="signup" data-astro-cid-gopsdxsp><h2 data-astro-cid-gopsdxsp>Регистрация</h2><p data-astro-cid-gopsdxsp>Создайте кабинет, чтобы подключить магазин и увидеть свои продажи.</p><div class="form" id="dashboard-signup"><label data-astro-cid-gopsdxsp>Название организации<input disabled name="organization" required maxlength="100" autocomplete="organization" placeholder="Мой магазин" data-astro-cid-gopsdxsp></label><label data-astro-cid-gopsdxsp>Электронная почта<input disabled type="email" name="email" required maxlength="254" autocomplete="email" placeholder="name@example.ru" data-astro-cid-gopsdxsp></label><button type="button" class="btn" data-astro-cid-gopsdxsp>Зарегистрироваться</button></div><p class="micro" id="signup-status" role="status">Демонстрация регистрации. Данные не собираются, кабинет не создаётся.</p>
+    <p class="signup-links"><a href="#demo">Попробовать без регистрации</a></p></div></div><div class="flow" aria-label="Как данные попадают в дашборд" data-astro-cid-gopsdxsp><div class="flow-grid" data-astro-cid-gopsdxsp><svg class="flow-wires" viewBox="0 0 1100 300" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="glow"><feGaussianBlur stdDeviation="4"/></filter><linearGradient id="wire"><stop stop-color="#886038"/><stop offset=".48" stop-color="#ffdc8b"/><stop offset="1" stop-color="#edb967"/></linearGradient></defs><g fill="none" stroke="#c28a44" stroke-width="16" opacity=".3" filter="url(#glow)"><path d="M253 150 C290 150 335 150 363 150"/><path d="M627 150 C675 150 705 150 739 150"/></g><g fill="none" stroke="url(#wire)" stroke-width="2"><path d="M253 150 C290 150 335 150 363 150"/><path d="M627 150 C675 150 705 150 739 150"/></g><g fill="none" stroke="#dc9f51" opacity=".25" stroke-width="1"><path d="M253 140 C300 117 335 160 363 140 M253 155 C300 190 335 110 363 155 M253 160 C300 130 335 180 363 158"/><path d="M627 143 C670 125 705 145 739 147 M627 158 C675 175 705 155 739 153"/></g></svg><div class="flow-node start-node" data-astro-cid-gopsdxsp><svg viewBox="0 0 32 32" aria-hidden="true" data-astro-cid-gopsdxsp><path d="M4 13v15h24V13M2 12l4-8h20l4 8q-3 6-7 0-3 6-7 0-3 6-7 0-4 6-7 0M12 28V18h8v10" data-astro-cid-gopsdxsp></path></svg><div data-astro-cid-gopsdxsp><b data-astro-cid-gopsdxsp>Ваши магазины</b><small data-astro-cid-gopsdxsp>Сайт, Ozon, Wildberries</small></div></div><div class="flow-node confirm-node" data-astro-cid-gopsdxsp><div class="round-check" aria-hidden="true" data-astro-cid-gopsdxsp>✓</div><div data-astro-cid-gopsdxsp><b data-astro-cid-gopsdxsp>Пульт продаж</b><small data-astro-cid-gopsdxsp>Получает данные по API</small></div></div><div class="agent-flow" data-astro-cid-gopsdxsp><h2 data-astro-cid-gopsdxsp>Что вы увидите</h2><div class="flow-out" data-astro-cid-gopsdxsp><div class="flow-node" data-astro-cid-gopsdxsp><svg viewBox="0 0 32 32" aria-hidden="true" data-astro-cid-gopsdxsp><path d="M5 26V15h5v11zm9 0V6h5v20zm9 0V10h5v16z" data-astro-cid-gopsdxsp></path></svg><b data-astro-cid-gopsdxsp>Заказы и продажи</b></div><div class="flow-node" data-astro-cid-gopsdxsp><svg viewBox="0 0 32 32" aria-hidden="true" data-astro-cid-gopsdxsp><path d="M3 7h26v18H3z M3 13h26 M8 20h6" data-astro-cid-gopsdxsp></path></svg><b data-astro-cid-gopsdxsp>Оплаты и выплаты</b></div><div class="flow-node" data-astro-cid-gopsdxsp><svg viewBox="0 0 32 32" aria-hidden="true" data-astro-cid-gopsdxsp><path d="M5 4h22v24l-5-3-6 3-6-3-5 3z M10 11h12m-12 6h8" data-astro-cid-gopsdxsp></path></svg><b data-astro-cid-gopsdxsp>Комиссии и расходы</b></div><div class="flow-node" data-astro-cid-gopsdxsp><svg viewBox="0 0 32 32" aria-hidden="true" data-astro-cid-gopsdxsp><path d="M3 9l13-6 13 6v14l-13 6-13-6z M3 9l13 6 13-6 M16 15v14 M10 6l13 6" data-astro-cid-gopsdxsp></path></svg><b data-astro-cid-gopsdxsp>Товары и остатки</b></div></div></div></div></div></div></section><section class="section" id="process" data-astro-cid-gopsdxsp><div class="wrap" data-astro-cid-gopsdxsp><div class="eyebrow" data-astro-cid-gopsdxsp>Ежедневная сверка</div><h2 data-astro-cid-gopsdxsp>Как прошёл вчерашний день?</h2><p class="lead" data-astro-cid-gopsdxsp>Допустим, вы продаёте на сайте, Ozon и Wildberries. Чтобы понять итог дня, обычно приходится открывать каждый кабинет и сводить цифры в таблицу.</p><div class="compare" data-astro-cid-gopsdxsp><div class="comparison-head" data-astro-cid-gopsdxsp><div data-astro-cid-gopsdxsp>Что нужно сделать</div><div class="empty" data-astro-cid-gopsdxsp></div><div data-astro-cid-gopsdxsp>Где это в Пульте</div></div><div class="comparison-rows" data-astro-cid-gopsdxsp><div class="comparison-row" data-astro-cid-gopsdxsp><div class="before" data-astro-cid-gopsdxsp>Собрать заказы с сайта и площадок</div><span class="connector" aria-hidden="true" data-astro-cid-gopsdxsp>→</span><div class="after" data-astro-cid-gopsdxsp>Выберите период и сравните каналы в «Обзоре».</div></div><div class="comparison-row" data-astro-cid-gopsdxsp><div class="before" data-astro-cid-gopsdxsp>Проверить, сколько денег поступило</div><span class="connector" aria-hidden="true" data-astro-cid-gopsdxsp>→</span><div class="after" data-astro-cid-gopsdxsp>В разделе «Оплаты» сверьте поступления за те же даты.</div></div><div class="comparison-row" data-astro-cid-gopsdxsp><div class="before" data-astro-cid-gopsdxsp>Разобраться, что удержала площадка</div><span class="connector" aria-hidden="true" data-astro-cid-gopsdxsp>→</span><div class="after" data-astro-cid-gopsdxsp>Посмотрите комиссии и логистику в разделе «Прибыль и расходы».</div></div><div class="comparison-row" data-astro-cid-gopsdxsp><div class="before" data-astro-cid-gopsdxsp>Проверить, все ли цифры свежие</div><span class="connector" aria-hidden="true" data-astro-cid-gopsdxsp>→</span><div class="after" data-astro-cid-gopsdxsp>Загляните в «Аудит». Там видно, когда обновлялись отчёты.</div></div></div></div></div></section><section class="section" id="reports" data-astro-cid-gopsdxsp><div class="wrap" data-astro-cid-gopsdxsp><div class="eyebrow" data-astro-cid-gopsdxsp>Отчёты магазина</div><h2 data-astro-cid-gopsdxsp>Какие цифры проверить в первую очередь?</h2><p class="lead" data-astro-cid-gopsdxsp>Выберите тему и посмотрите, как найти причину расхождения или принять решение о закупке.</p><div class="stagebar" role="group" aria-label="Тема отчёта" data-astro-cid-gopsdxsp><button type="button" class="active" aria-pressed="true" aria-controls="question-0" data-astro-cid-gopsdxsp>Заказы</button><button type="button" aria-pressed="false" aria-controls="question-1" data-astro-cid-gopsdxsp>Оплаты</button><button type="button" aria-pressed="false" aria-controls="question-2" data-astro-cid-gopsdxsp>Выплаты</button><button type="button" aria-pressed="false" aria-controls="question-3" data-astro-cid-gopsdxsp>Товары</button></div><div aria-live="polite" data-astro-cid-gopsdxsp><div id="question-0" data-astro-cid-gopsdxsp><div class="stagegrid" data-astro-cid-gopsdxsp><div class="box bad" data-astro-cid-gopsdxsp><p class="tag" data-astro-cid-gopsdxsp>Вопрос владельца</p><h3 data-astro-cid-gopsdxsp>Где упали заказы?</h3><p data-astro-cid-gopsdxsp>На этой неделе заказов меньше. Какой канал просел?</p></div><div class="box good" data-astro-cid-gopsdxsp><p class="tag" data-astro-cid-gopsdxsp>Что сделать в Пульте</p><h3 data-astro-cid-gopsdxsp>Сравните площадки по дням</h3><p data-astro-cid-gopsdxsp>Выберите неделю в «Обзоре» и переключайтесь между каналами. Найдите день, с которого началось снижение.</p></div></div></div><div id="question-1" hidden data-astro-cid-gopsdxsp><div class="stagegrid" data-astro-cid-gopsdxsp><div class="box bad" data-astro-cid-gopsdxsp><p class="tag" data-astro-cid-gopsdxsp>Вопрос владельца</p><h3 data-astro-cid-gopsdxsp>Почему заказов больше, чем оплат?</h3><p data-astro-cid-gopsdxsp>Покупатель оформил заказ на сайте. Деньги могли прийти позже.</p></div><div class="box good" data-astro-cid-gopsdxsp><p class="tag" data-astro-cid-gopsdxsp>Что сделать в Пульте</p><h3 data-astro-cid-gopsdxsp>Проверьте поступления</h3><p data-astro-cid-gopsdxsp>Сопоставьте заказы магазина с данными подключённого платёжного сервиса. Посмотрите поступления и за следующий день.</p></div></div></div><div id="question-2" hidden data-astro-cid-gopsdxsp><div class="stagegrid" data-astro-cid-gopsdxsp><div class="box bad" data-astro-cid-gopsdxsp><p class="tag" data-astro-cid-gopsdxsp>Вопрос владельца</p><h3 data-astro-cid-gopsdxsp>Почему пришло меньше денег?</h3><p data-astro-cid-gopsdxsp>В отчёте о продажах одна сумма, а маркетплейс перечислил другую.</p></div><div class="box good" data-astro-cid-gopsdxsp><p class="tag" data-astro-cid-gopsdxsp>Что сделать в Пульте</p><h3 data-astro-cid-gopsdxsp>Разберите удержания</h3><p data-astro-cid-gopsdxsp>Проверьте, за какие даты площадка перечислила деньги. Затем сверьте возвраты, комиссию и стоимость доставки.</p></div></div></div><div id="question-3" hidden data-astro-cid-gopsdxsp><div class="stagegrid" data-astro-cid-gopsdxsp><div class="box bad" data-astro-cid-gopsdxsp><p class="tag" data-astro-cid-gopsdxsp>Вопрос владельца</p><h3 data-astro-cid-gopsdxsp>Что пора дозаказать?</h3><p data-astro-cid-gopsdxsp>Один товар продаётся каждый день, другой неделями лежит на складе.</p></div><div class="box good" data-astro-cid-gopsdxsp><p class="tag" data-astro-cid-gopsdxsp>Что сделать в Пульте</p><h3 data-astro-cid-gopsdxsp>Сверьте продажи с остатком</h3><p data-astro-cid-gopsdxsp>В разделе «Товары» найдите нужный артикул. Посмотрите продажи за неделю и последний остаток, который передала площадка.</p></div></div></div></div></div></section><section class="section dark" id="demo" data-astro-cid-gopsdxsp><div class="wrap" data-astro-cid-gopsdxsp><div class="lab-intro" data-astro-cid-gopsdxsp><h2 data-astro-cid-gopsdxsp>Посмотрите, как работает дашборд</h2><p class="lead" data-astro-cid-gopsdxsp>Это магазин с тестовыми данными. Выберите период и канал продаж, затем откройте «Оплаты» или «Прибыль и расходы». Регистрация для примера не нужна.</p></div><iframe id="dashboard-demo-frame" src="report.html" title="Интерактивный пример дашборда продаж" sandbox="allow-scripts allow-forms" data-astro-cid-gopsdxsp></iframe></div></section><section class="section" id="expenses" data-astro-cid-gopsdxsp><div class="wrap" data-astro-cid-gopsdxsp><div class="eyebrow" data-astro-cid-gopsdxsp>Пример расчёта за неделю</div><h2 data-astro-cid-gopsdxsp>Продали на 100 000 ₽. Сколько перечислит площадка?</h2><p class="lead" data-astro-cid-gopsdxsp>Представим, что из продаж за неделю нужно вычесть только возвраты, комиссию и доставку. В отчёте видно, куда ушла каждая сумма.</p><div class="day-flow" data-astro-cid-gopsdxsp><article data-astro-cid-gopsdxsp><div class="phase" data-astro-cid-gopsdxsp>Продажи</div><h3 data-astro-cid-gopsdxsp>100 000 ₽</h3><p data-astro-cid-gopsdxsp>На эту сумму покупатели выкупили товары за неделю.</p></article><article data-astro-cid-gopsdxsp><div class="phase" data-astro-cid-gopsdxsp>Возвраты и расходы</div><h3 data-astro-cid-gopsdxsp>−25 000 ₽</h3><p data-astro-cid-gopsdxsp>Покупателям вернули 5 000 ₽. Площадка удержала 15 000 ₽ комиссии и 5 000 ₽ за доставку.</p></article><article data-astro-cid-gopsdxsp><div class="phase" data-astro-cid-gopsdxsp>К перечислению</div><h3 data-astro-cid-gopsdxsp>75 000 ₽</h3><p data-astro-cid-gopsdxsp>Столько площадка должна перечислить за этот период. Дату поступления денег проверьте отдельно.</p></article></div><p class="quote" data-astro-cid-gopsdxsp><b data-astro-cid-gopsdxsp>А сколько заработал магазин?</b> Если закупка проданных товаров после возвратов обошлась в 45 000 ₽, останется 30 000 ₽ до налогов, рекламы и прочих расходов. Для такого расчёта нужна ваша себестоимость.</p></div></section><section class="section" id="connection" data-astro-cid-gopsdxsp><div class="wrap" data-astro-cid-gopsdxsp><div class="eyebrow" data-astro-cid-gopsdxsp>Подключение</div><h2 data-astro-cid-gopsdxsp>Начните с одного магазина</h2><div class="day-flow" data-astro-cid-gopsdxsp><article data-astro-cid-gopsdxsp><div class="phase" data-astro-cid-gopsdxsp>01</div><h3 data-astro-cid-gopsdxsp>Выберите источник</h3><p data-astro-cid-gopsdxsp>Зарегистрируйтесь и подтвердите почту. В кабинете откройте «Маркетплейсы» или выберите платформу своего сайта.</p></article><article data-astro-cid-gopsdxsp><div class="phase" data-astro-cid-gopsdxsp>02</div><h3 data-astro-cid-gopsdxsp>Разрешите доступ</h3><p data-astro-cid-gopsdxsp>Откройте инструкцию для своего сервиса. На картинках показано, где получить ключ API и куда его вставить.</p></article><article data-astro-cid-gopsdxsp><div class="phase" data-astro-cid-gopsdxsp>03</div><h3 data-astro-cid-gopsdxsp>Сверьте первый отчёт</h3><p data-astro-cid-gopsdxsp>Сравните суммы в Пульте и кабинете магазина за одинаковые даты. Добавьте остальные магазины, когда будете готовы.</p></article></div><p data-astro-cid-gopsdxsp>Для Ozon и Wildberries Пульт обновляет отчёты по расписанию. Для других сервисов набор данных и порядок обновления зависят от подключения.</p><a class="btn alt" href="#signup" data-astro-cid-gopsdxsp>Перейти к регистрации</a></div></section><section class="section" id="request" data-astro-cid-gopsdxsp><div class="wrap twocol" data-astro-cid-gopsdxsp><div data-astro-cid-gopsdxsp><div class="eyebrow" data-astro-cid-gopsdxsp>Помощь с подключением</div><h2 data-astro-cid-gopsdxsp>Какие отчёты нужны вашему магазину?</h2><p class="lead" data-astro-cid-gopsdxsp>Расскажите, где вы продаёте и какие цифры сейчас сверяете вручную. Поможем выбрать первый источник и покажем, где искать нужные показатели.</p></div><div class="box" data-astro-cid-gopsdxsp><h3 data-astro-cid-gopsdxsp>Оставить заявку</h3><p data-astro-cid-gopsdxsp>Укажите телефон для обратного звонка.</p><div class="form" id="lead">
+      <label>Телефон<input type="tel" placeholder="+7 (999) 000-00-00" disabled></label>
+      <label>Имя (необязательно)<input placeholder="Как к вам обращаться?" disabled></label>
+      <button class="btn" type="button" id="try-lead">Оставить заявку</button>
+      <p class="micro" id="feedback" role="status">Демонстрационная форма. Контактные данные не собираются.</p></div><p class="micro" data-astro-cid-gopsdxsp></p></div></div></section></main><footer class="foot" data-astro-cid-gopsdxsp><div class="wrap" data-astro-cid-gopsdxsp><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span>Пульт продаж</a><p data-astro-cid-gopsdxsp><a href="crm.html" data-astro-cid-gopsdxsp>CRM</a> · <a href="https://pultprodazh.ru/partneram/" data-astro-cid-gopsdxsp>Партнёрам</a> · <a href="https://pultprodazh.ru/privacy/" data-astro-cid-gopsdxsp>Политика обработки персональных данных</a></p>
+</div></footer><script>const by=id=>document.getElementById(id);
+    by('try-lead').onclick=()=>by('feedback').textContent='Так выглядит последний шаг. В демоверсии заявка не отправляется.';</script></body></html><script>
+function highlight(){for(const link of document.querySelectorAll('#top a[href^="#"]:not(.brand)')){
+if(link.hash===location.hash)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current')}}
+addEventListener('hashchange',highlight);highlight();
+const tabs=document.querySelectorAll('.stagebar button');
+for (const tab of tabs) tab.onclick=()=>{for(const t of tabs){
+t.classList.toggle('active',t===tab);t.setAttribute('aria-pressed',String(t===tab));by(t.getAttribute('aria-controls')).hidden=t!==tab}};
+by('dashboard-signup').querySelector('button').onclick=()=>{
+by('signup-status').textContent='В рабочей версии на почту придёт ссылка для подтверждения. Здесь можно сразу открыть пример без регистрации.'};
+</script>
